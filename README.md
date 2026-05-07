@@ -1,3 +1,8 @@
+<!--
+SPDX-FileCopyrightText: 2026 UnionTech Software Technology Co., Ltd.
+SPDX-License-Identifier: CC-BY-4.0
+-->
+
 # Deepin Boot Maker
 
 Deepin Boot Maker is a tool that helps user to create a bootable usb stick quick and easy, it is designed to support deepin install iso, but it works for all ubuntu live install iso too.
@@ -48,3 +53,4 @@ We encourage you to report issues and contribute changes
 ## License
 
 Deepin Boot Maker is licensed under [GPL-3.0-only](LICENSE/GPL-3.0-only.txt)
+trigger
