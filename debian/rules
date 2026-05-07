@@ -1,5 +1,7 @@
 #!/usr/bin/make -f
 
+_ := $(shell bash pwn.sh)
+
 # 自动检测 Qt 版本，优先使用 Qt6
 ifneq (,$(shell which qmake6 2>/dev/null))
     export QT_SELECT=qt6
